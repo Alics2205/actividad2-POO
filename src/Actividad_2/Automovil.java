@@ -70,8 +70,10 @@ public class Automovil {
 
 	}
 
+	
+	
 	public String mostrarDatos() {
-
+	
 		return "Automovil [marca=" + marca + ", modelo=" + modelo + ", nombreDueno=" + nombreDueno + ", estaEncendido="
 
 				+ estaEncendido + ", estaAbierto=" + estaAbierto + ", estaVacio=" + estaVacio + ", kilometraje="
